@@ -1,0 +1,1 @@
+(S (PRON O) (VP (VSEQ (VB tla) (VB goroga)) (ADVP (ADVT jaanong))))

@@ -1,0 +1,1 @@
+(S (PRON Re) (VP (VSEQ (VB ne) (VB tsamaya)) (ADVP (ADVT kgale))))

@@ -1,0 +1,41 @@
+Ke PRON
+Ba PRON
+Re PRON
+O PRON
+
+tsogile VB
+tla VB
+tsamaya VB
+reetsa VB
+goroga VB
+tshwanetse VB
+dira VB
+bona VB
+boa VB
+kopana VB
+simolola VB
+boela VB
+utlwile VB
+tsena VB
+bua VB
+le VB
+mmona VB
+tsoga VB
+ne VB
+
+go X
+mo X
+a X
+ka X
+ra X
+teng X
+
+gompieno ADVT
+kamoso ADVT
+maabane ADVT
+jaanong ADVT
+kgale ADVT
+bosigo ADVT
+moso ADVT
+motshegare ADVT
+maitseboa ADVT

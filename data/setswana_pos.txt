@@ -1,0 +1,6 @@
+Ke_PRON tsogile_VB gompieno_ADVT
+Ba_PRON tla_VB tsamaya_VB kamoso_ADVT
+Re_PRON ne_VB reetsa_VB maabane_ADVT
+O_PRON tla_VB goroga_VB jaanong_ADVT
+Re_PRON ne_VB tsamaya_VB kgale_ADVT
+

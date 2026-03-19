@@ -1,0 +1,50 @@
+Ke tsogile gompieno | gompieno | ACCEPTED
+Ba tla tsamaya kamoso | kamoso | ACCEPTED
+Re ne reetsa maabane | maabane | ACCEPTED
+O tla goroga jaanong | jaanong | ACCEPTED
+Re ne tsamaya kgale | kgale | ACCEPTED
+Ke tshwanetse go tsamaya bosigo | bosigo | ACCEPTED
+Ba tla boa moso | moso | ACCEPTED
+Re tshwanetse go dira gompieno | gompieno | ACCEPTED
+O ne a tla maabane | maabane | ACCEPTED
+Ke tla mo bona kamoso | kamoso | ACCEPTED
+Ba ne ba tsamaya kgale | kgale | ACCEPTED
+Re tla kopana jaanong | jaanong | ACCEPTED
+O tsogile bosigo | bosigo | ACCEPTED
+Ke ne ke le teng maabane | maabane | ACCEPTED
+Ba tla goroga gompieno | gompieno | ACCEPTED
+Re tshwanetse go simolola jaanong | jaanong | ACCEPTED
+O tla boela kamoso | kamoso | ACCEPTED
+Ke mo utlwile maabane | maabane | ACCEPTED
+Ba ne ba tsena bosigo | bosigo | ACCEPTED
+Re ne ra simolola kgale | kgale | ACCEPTED
+Ke tla tsamaya motshegare | motshegare | ACCEPTED
+O ne a tla maitseboa | maitseboa | ACCEPTED
+Ba tla tsoga gompieno | gompieno | ACCEPTED
+Re tla boela kamoso | kamoso | ACCEPTED
+Ke ne ka mmona maabane | maabane | ACCEPTED
+Ba ne ba goroga jaanong | jaanong | ACCEPTED
+O ne a bua kgale | kgale | ACCEPTED
+Re tla tsamaya bosigo | bosigo | ACCEPTED
+Ke ne ka tsena motshegare | motshegare | ACCEPTED
+Ba tla tsamaya maitseboa | maitseboa | ACCEPTED
+Ke gompieno | NONE | REJECTED
+Gompieno Ke tsogile | NONE | REJECTED
+Tsogile Ke gompieno | NONE | REJECTED
+Ba kamoso tsamaya | NONE | REJECTED
+Maabane reetsa Re | NONE | REJECTED
+Jaanong O goroga | NONE | REJECTED
+Kgale tsamaya ne Re | NONE | REJECTED
+Bosigo Ke tshwanetse | NONE | REJECTED
+Moso Ba boa tla | NONE | REJECTED
+Gompieno dira Re tshwanetse | NONE | REJECTED
+Maabane O ne tla | NONE | REJECTED
+Kamoso Ke bona mo | NONE | REJECTED
+Kgale Ba ne tsamaya | NONE | REJECTED
+Jaanong kopana Re tla | NONE | REJECTED
+Bosigo tsogile O | NONE | REJECTED
+Maabane teng Ke ne | NONE | REJECTED
+Gompieno goroga Ba tla | NONE | REJECTED
+Jaanong simolola Re tshwanetse | NONE | REJECTED
+Kamoso boela O tla | NONE | REJECTED
+Maabane utlwile Ke mo | NONE | REJECTED

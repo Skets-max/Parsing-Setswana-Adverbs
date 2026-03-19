@@ -1,0 +1,460 @@
+EVALUATION RESULTS
+================================================================================
+
+Sentence: Ke tsogile gompieno
+Words: ['Ke', 'tsogile', 'gompieno']
+Tags: ['PRON', 'VB', 'ADVT']
+Expected adverb: gompieno
+Actual adverb: gompieno
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba tla tsamaya kamoso
+Words: ['Ba', 'tla', 'tsamaya', 'kamoso']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: kamoso
+Actual adverb: kamoso
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re ne reetsa maabane
+Words: ['Re', 'ne', 'reetsa', 'maabane']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: maabane
+Actual adverb: maabane
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: O tla goroga jaanong
+Words: ['O', 'tla', 'goroga', 'jaanong']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: jaanong
+Actual adverb: jaanong
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re ne tsamaya kgale
+Words: ['Re', 'ne', 'tsamaya', 'kgale']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: kgale
+Actual adverb: kgale
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke tshwanetse go tsamaya bosigo
+Words: ['Ke', 'tshwanetse', 'go', 'tsamaya', 'bosigo']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: bosigo
+Actual adverb: bosigo
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba tla boa moso
+Words: ['Ba', 'tla', 'boa', 'moso']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: moso
+Actual adverb: moso
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re tshwanetse go dira gompieno
+Words: ['Re', 'tshwanetse', 'go', 'dira', 'gompieno']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: gompieno
+Actual adverb: gompieno
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: O ne a tla maabane
+Words: ['O', 'ne', 'a', 'tla', 'maabane']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: maabane
+Actual adverb: maabane
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke tla mo bona kamoso
+Words: ['Ke', 'tla', 'mo', 'bona', 'kamoso']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: kamoso
+Actual adverb: kamoso
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba ne ba tsamaya kgale
+Words: ['Ba', 'ne', 'ba', 'tsamaya', 'kgale']
+Tags: ['PRON', 'VB', 'PRON', 'VB', 'ADVT']
+Expected adverb: kgale
+Actual adverb: kgale
+Expected result: ACCEPTED
+Actual result: REJECTED
+Correct: False
+--------------------------------------------------------------------------------
+Sentence: Re tla kopana jaanong
+Words: ['Re', 'tla', 'kopana', 'jaanong']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: jaanong
+Actual adverb: jaanong
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: O tsogile bosigo
+Words: ['O', 'tsogile', 'bosigo']
+Tags: ['PRON', 'VB', 'ADVT']
+Expected adverb: bosigo
+Actual adverb: bosigo
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke ne ke le teng maabane
+Words: ['Ke', 'ne', 'ke', 'le', 'teng', 'maabane']
+Tags: ['PRON', 'VB', 'PRON', 'VB', 'X', 'ADVT']
+Expected adverb: maabane
+Actual adverb: maabane
+Expected result: ACCEPTED
+Actual result: REJECTED
+Correct: False
+--------------------------------------------------------------------------------
+Sentence: Ba tla goroga gompieno
+Words: ['Ba', 'tla', 'goroga', 'gompieno']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: gompieno
+Actual adverb: gompieno
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re tshwanetse go simolola jaanong
+Words: ['Re', 'tshwanetse', 'go', 'simolola', 'jaanong']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: jaanong
+Actual adverb: jaanong
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: O tla boela kamoso
+Words: ['O', 'tla', 'boela', 'kamoso']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: kamoso
+Actual adverb: kamoso
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke mo utlwile maabane
+Words: ['Ke', 'mo', 'utlwile', 'maabane']
+Tags: ['PRON', 'X', 'VB', 'ADVT']
+Expected adverb: maabane
+Actual adverb: maabane
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba ne ba tsena bosigo
+Words: ['Ba', 'ne', 'ba', 'tsena', 'bosigo']
+Tags: ['PRON', 'VB', 'PRON', 'VB', 'ADVT']
+Expected adverb: bosigo
+Actual adverb: bosigo
+Expected result: ACCEPTED
+Actual result: REJECTED
+Correct: False
+--------------------------------------------------------------------------------
+Sentence: Re ne ra simolola kgale
+Words: ['Re', 'ne', 'ra', 'simolola', 'kgale']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: kgale
+Actual adverb: kgale
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke tla tsamaya motshegare
+Words: ['Ke', 'tla', 'tsamaya', 'motshegare']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: motshegare
+Actual adverb: motshegare
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: O ne a tla maitseboa
+Words: ['O', 'ne', 'a', 'tla', 'maitseboa']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: maitseboa
+Actual adverb: maitseboa
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba tla tsoga gompieno
+Words: ['Ba', 'tla', 'tsoga', 'gompieno']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: gompieno
+Actual adverb: gompieno
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re tla boela kamoso
+Words: ['Re', 'tla', 'boela', 'kamoso']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: kamoso
+Actual adverb: kamoso
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke ne ka mmona maabane
+Words: ['Ke', 'ne', 'ka', 'mmona', 'maabane']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: maabane
+Actual adverb: maabane
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba ne ba goroga jaanong
+Words: ['Ba', 'ne', 'ba', 'goroga', 'jaanong']
+Tags: ['PRON', 'VB', 'PRON', 'VB', 'ADVT']
+Expected adverb: jaanong
+Actual adverb: jaanong
+Expected result: ACCEPTED
+Actual result: REJECTED
+Correct: False
+--------------------------------------------------------------------------------
+Sentence: O ne a bua kgale
+Words: ['O', 'ne', 'a', 'bua', 'kgale']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: kgale
+Actual adverb: kgale
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Re tla tsamaya bosigo
+Words: ['Re', 'tla', 'tsamaya', 'bosigo']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: bosigo
+Actual adverb: bosigo
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke ne ka tsena motshegare
+Words: ['Ke', 'ne', 'ka', 'tsena', 'motshegare']
+Tags: ['PRON', 'VB', 'X', 'VB', 'ADVT']
+Expected adverb: motshegare
+Actual adverb: motshegare
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba tla tsamaya maitseboa
+Words: ['Ba', 'tla', 'tsamaya', 'maitseboa']
+Tags: ['PRON', 'VB', 'VB', 'ADVT']
+Expected adverb: maitseboa
+Actual adverb: maitseboa
+Expected result: ACCEPTED
+Actual result: ACCEPTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ke gompieno
+Words: ['Ke', 'gompieno']
+Tags: ['PRON', 'ADVT']
+Expected adverb: NONE
+Actual adverb: gompieno
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Gompieno Ke tsogile
+Words: ['Gompieno', 'Ke', 'tsogile']
+Tags: ['ADVT', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Gompieno
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Tsogile Ke gompieno
+Words: ['Tsogile', 'Ke', 'gompieno']
+Tags: ['VB', 'PRON', 'ADVT']
+Expected adverb: NONE
+Actual adverb: gompieno
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Ba kamoso tsamaya
+Words: ['Ba', 'kamoso', 'tsamaya']
+Tags: ['PRON', 'ADVT', 'VB']
+Expected adverb: NONE
+Actual adverb: kamoso
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Maabane reetsa Re
+Words: ['Maabane', 'reetsa', 'Re']
+Tags: ['ADVT', 'VB', 'PRON']
+Expected adverb: NONE
+Actual adverb: Maabane
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Jaanong O goroga
+Words: ['Jaanong', 'O', 'goroga']
+Tags: ['ADVT', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Jaanong
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Kgale tsamaya ne Re
+Words: ['Kgale', 'tsamaya', 'ne', 'Re']
+Tags: ['ADVT', 'VB', 'VB', 'PRON']
+Expected adverb: NONE
+Actual adverb: Kgale
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Bosigo Ke tshwanetse
+Words: ['Bosigo', 'Ke', 'tshwanetse']
+Tags: ['ADVT', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Bosigo
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Moso Ba boa tla
+Words: ['Moso', 'Ba', 'boa', 'tla']
+Tags: ['ADVT', 'PRON', 'VB', 'VB']
+Expected adverb: NONE
+Actual adverb: Moso
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Gompieno dira Re tshwanetse
+Words: ['Gompieno', 'dira', 'Re', 'tshwanetse']
+Tags: ['ADVT', 'VB', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Gompieno
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Maabane O ne tla
+Words: ['Maabane', 'O', 'ne', 'tla']
+Tags: ['ADVT', 'PRON', 'VB', 'VB']
+Expected adverb: NONE
+Actual adverb: Maabane
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Kamoso Ke bona mo
+Words: ['Kamoso', 'Ke', 'bona', 'mo']
+Tags: ['ADVT', 'PRON', 'VB', 'X']
+Expected adverb: NONE
+Actual adverb: Kamoso
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Kgale Ba ne tsamaya
+Words: ['Kgale', 'Ba', 'ne', 'tsamaya']
+Tags: ['ADVT', 'PRON', 'VB', 'VB']
+Expected adverb: NONE
+Actual adverb: Kgale
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Jaanong kopana Re tla
+Words: ['Jaanong', 'kopana', 'Re', 'tla']
+Tags: ['ADVT', 'VB', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Jaanong
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Bosigo tsogile O
+Words: ['Bosigo', 'tsogile', 'O']
+Tags: ['ADVT', 'VB', 'PRON']
+Expected adverb: NONE
+Actual adverb: Bosigo
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Maabane teng Ke ne
+Words: ['Maabane', 'teng', 'Ke', 'ne']
+Tags: ['ADVT', 'X', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Maabane
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Gompieno goroga Ba tla
+Words: ['Gompieno', 'goroga', 'Ba', 'tla']
+Tags: ['ADVT', 'VB', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Gompieno
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Jaanong simolola Re tshwanetse
+Words: ['Jaanong', 'simolola', 'Re', 'tshwanetse']
+Tags: ['ADVT', 'VB', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Jaanong
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Kamoso boela O tla
+Words: ['Kamoso', 'boela', 'O', 'tla']
+Tags: ['ADVT', 'VB', 'PRON', 'VB']
+Expected adverb: NONE
+Actual adverb: Kamoso
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+Sentence: Maabane utlwile Ke mo
+Words: ['Maabane', 'utlwile', 'Ke', 'mo']
+Tags: ['ADVT', 'VB', 'PRON', 'X']
+Expected adverb: NONE
+Actual adverb: Maabane
+Expected result: REJECTED
+Actual result: REJECTED
+Correct: True
+--------------------------------------------------------------------------------
+
+SUMMARY
+================================================================================
+Total sentences: 50
+Correct classifications: 46
+Accuracy: 92.00%
+Recall: 86.67%
